@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+dense_db/
+tfidf_retriever.pkl
+graph.pkl
+output.txt
+output.pdf
